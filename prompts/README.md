@@ -4,6 +4,7 @@
 
 | 影片 | 填写或修改 |
 | --- | --- |
+| 地心戴森穹顶 · DYSON CORE | [dyson-core.txt](https://github.com/rain888-ai/rain-screen/edit/main/prompts/dyson-core.txt) |
 | 过闸 · 回响版 | [guozha.txt](https://github.com/rain888-ai/rain-screen/edit/main/prompts/guozha.txt) |
 | 起锚 | [anchor.txt](https://github.com/rain888-ai/rain-screen/edit/main/prompts/anchor.txt) |
 | 引航 | [pilot.txt](https://github.com/rain888-ai/rain-screen/edit/main/prompts/pilot.txt) |
