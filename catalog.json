@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "films": [
+    {
+      "id": "dyson-core",
+      "title": "地心戴森穹顶",
+      "sha256": "989eb647f85a37d1af0029af2f5a073b7091ad1910491ba356e377da665cdd2e",
+      "size": 214170780
+    },
+    {
+      "id": "guozha",
+      "title": "过闸 · 回响版",
+      "sha256": "90ec72a8b0c3d7f9e94223c21a52671092d643846e1af105604f77fdc15a42ec",
+      "size": 156959562
+    }
+  ]
+}
