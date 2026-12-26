@@ -2,6 +2,12 @@
   "version": 1,
   "films": [
     {
+      "id": "film-e53a9311efaff285ff9de491",
+      "title": "打捞神明·最终版",
+      "sha256": "e53a9311efaff285ff9de4914be7f806fd02638b84d1253537d17e06161e64ea",
+      "size": 447788285
+    },
+    {
       "id": "dyson-core",
       "title": "地心戴森穹顶",
       "sha256": "989eb647f85a37d1af0029af2f5a073b7091ad1910491ba356e377da665cdd2e",
