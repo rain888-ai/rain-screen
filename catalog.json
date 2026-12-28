@@ -2,6 +2,12 @@
   "version": 1,
   "films": [
     {
+      "id": "film-64cf1a67a999698cbc2c34a7",
+      "title": "2026–2030 AI推理档位的演变·14秒流光版",
+      "sha256": "64cf1a67a999698cbc2c34a7785a505f5f68fdf3257f5c15f9c6b12f40d3ca60",
+      "size": 3137963
+    },
+    {
       "id": "film-c0ced9e679fb8e68ce46919c",
       "title": "烛龙·一息万年·最终版",
       "sha256": "c0ced9e679fb8e68ce46919c88c8ee59e6478ef5ed9122cf819b4c743d976051",
